@@ -1,0 +1,61 @@
+body{
+    font-family: Arial, sans-serif;
+    margin:20;
+    background-color:linen;
+    color:black;
+}
+
+/* HEADER */
+header{
+    background:linear-gradient(to right, #1e2a38, #2f4454);
+    padding:30px;
+    text-align:center;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* TITLU */
+header h1{
+    color:black;
+    font-size:40px;
+    margin-bottom:15px;
+    letter-spacing:2px;
+}
+
+/* MENIU */
+nav a{
+    color:brown;
+    text-decoration:none;
+    margin:0 20px;
+    font-size:18px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+/* EFECT CAND TRECI CU MOUSEUL */
+nav a:hover{
+    color:navy;
+}
+
+/* CONTINUT */
+p{
+    line-height:1.8;
+    margin:25px;
+    font-size:18px;
+}
+
+/* POZA */
+.poza-dreapta{
+    float:right;
+    width:250px;
+    margin-left:25px;
+    margin-right:25px;
+    margin-top:20px;
+    border-radius:15px;
+    box-shadow:0 0 15px rgba(0,0,0,0.3);
+}
+
+header h2{
+    color:#dbe4ee;
+    font-weight:normal;
+    margin-top:-10px;
+}
